@@ -5,7 +5,7 @@ All products (CMA/CPH/CTP/CTT) have been validated against CALIOP lidar observat
 CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially collocated with the SEVIRI pixels using `atrain_match` (https://github.com/foua-pps/atrain_match). SEVIRI pixels with scanning angles > 70° have been dropped from the collocations.
 
 
-# Cloud Mask (CMA)
+# Cloud Mask
 ***
 | Score | Value |
 |-------|-------|
@@ -21,7 +21,7 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean CFC**| 62% |
 |**Number of observations**| 580 414 |
 
-# Cloud Phase (CPH)
+# Cloud Phase
 ***
 | Score | Value |
 |-------|-------|
@@ -37,7 +37,7 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean LCF**| 46% |
 |**Number of observations**| 267 900 |
 
-# Cloud Top Pressure (CTP)
+# Cloud Top Pressure
 | Statistic | ALL | LIQ | ICE |
 |-----------|-----|-----|-----|
 |**Bias [hPa]**   | -4.4|-38.1|9.8|
@@ -47,5 +47,5 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean [hPa]**| 450.0 |743.9|217.4|
 |**Number of observations**| 267 899|106 258|127 256|
 
-# Cloud Top Pressure Uncertainty (CTPU)
+# Cloud Top Pressure Uncertainty
      
