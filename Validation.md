@@ -1,3 +1,39 @@
-## Cloud Mask (CMA)
+This section presents some examples from the version 3 networks validation to give a potential user an idea of the SEVIRI_ML performance. A scientific manuscript with a full validation is in the making at this time.
 
+All products (CMA/CPH/CTP/CTT) have been validated against CALIOP lidar observations which are assumed to have a higher quality than cloud parameters derived from passive instruments. 
+
+CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially collocated with the SEVIRI pixels using `atrain_match` (https://github.com/foua-pps/atrain_match). SEVIRI pixels with scanning angles > 70° have been dropped from the collocations.
+
+
+## Cloud Mask (CMA)
 ***
+| Score | Value |
+|-------|-------|
+|**Hitrate**| 85 % |
+|**Probability of Detection cloud**| 83% |
+|**Probability of Detection clear**| 89% |
+|**False Alarm Rate cloud**| 7%|
+|**False Alarm Rate clear**| 23%|
+|**Heidke Skill Score**| 0.70|
+|**Hansen-Kuipers Skill Score**|0.72|
+|**CFC Bias**|-6%|
+| **SEVIRI mean CFC**| 56% |
+|**CALIOP mean CFC**| 62% |
+|**Number of observations**| 580 414 |
+
+## Cloud Phase (CPH)
+***
+| Score | Value |
+|-------|-------|
+|**Hitrate**| 86 % |
+|**Probability of Detection ice**| 89% |
+|**Probability of Detection liquid**| 82% |
+|**False Alarm Rate ice**| 15%|
+|**False Alarm Rate liquid**| 13%|
+|**Heidke Skill Score**| 0.72|
+|**Hansen-Kuipers Skill Score**|0.71|
+|**CFC Bias**|-2%|
+| **SEVIRI mean LCF**| 46% |
+|**CALIOP mean LCF**| 44% |
+|**Number of observations**| 261 088 |
+     
