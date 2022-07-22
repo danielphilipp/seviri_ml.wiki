@@ -5,11 +5,11 @@ All products (CMA/CPH/CTP/CTT) have been validated against CALIOP lidar observat
 CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially collocated with the SEVIRI pixels using `atrain_match` (https://github.com/foua-pps/atrain_match). SEVIRI pixels with scanning angles > 70° have been dropped from the collocations.
 
 
-## Cloud Mask (CMA)
+# Cloud Mask (CMA)
 ***
 | Score | Value |
 |-------|-------|
-|**Hitrate**| 85 % |
+|**Hitrate**| 85% |
 |**Probability of Detection cloud**| 83% |
 |**Probability of Detection clear**| 89% |
 |**False Alarm Rate cloud**| 7%|
@@ -21,11 +21,11 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean CFC**| 62% |
 |**Number of observations**| 580 414 |
 
-## Cloud Phase (CPH)
+# Cloud Phase (CPH)
 ***
 | Score | Value |
 |-------|-------|
-|**Hitrate**| 87 % |
+|**Hitrate**| 87% |
 |**Probability of Detection ice**| 88% |
 |**Probability of Detection liquid**| 87% |
 |**False Alarm Rate ice**| 11%|
@@ -36,4 +36,16 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 | **SEVIRI mean LCF**| 46% |
 |**CALIOP mean LCF**| 46% |
 |**Number of observations**| 267 900 |
+
+# Cloud Top Pressure (CTP)
+| Statistic | ALL | LIQ | ICE |
+|-----------|-----|-----|-----|
+|**Bias [hPa]**   | -4.4|-38.1|9.8|
+|**MAE [hPa]**    | 85.1 |62.6|45.0|
+|**RMSE [hPa]**   | 155.9 |99.1|76.1|
+|**SEVIRI mean [hPa]**| 445.6 |705.8|227.3|
+|**CALIOP mean [hPa]**| 450.0 |743.9|217.4|
+|**Number of observations**| 267 899|106 258|127 256|
+
+# Cloud Top Pressure Uncertainty (CTPU)
      
