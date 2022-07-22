@@ -1,1 +1,2 @@
-Welcome to the seviri_ml wiki!
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/trackplot-rgb.png" width="1000" alt="SEVIRI_ML: CALIOP along-track atmospheric cross-section with SEVIRI_ML products."></p>
+**Fig. 1:** CALIOP along-track atmospheric cross-section with SEVIRI_ML products added. Greyish columns: CALIOP liquid cloud with shading indicating optical depth range. Pinkish columns: CALIOP liquid cloud with shading indicating optical depth range. Green dots: SEVIRI_ML detected ice cloud. Red dots: SEVIRI_ML detected liquid cloud. Error bars: 1-sigma CTP uncertainty.
