@@ -4,9 +4,8 @@ All products (CMA/CPH/CTP/CTT) have been validated against CALIOP lidar observat
 
 CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially collocated with the SEVIRI pixels using `atrain_match` (https://github.com/foua-pps/atrain_match). SEVIRI pixels with scanning angles > 70° have been dropped from the collocations.
 
-
 # Cloud Mask
-***
+
 | Score | Value |
 |-------|-------|
 |**Hitrate**| 85% |
@@ -21,8 +20,10 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean CFC**| 62% |
 |**Number of observations**| 580 414 |
 
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/cma_validation.png" width="800" alt="SEVIRI_ML: Cloud mask scores against CALIOP on 5x5 degrees grid">
+
 # Cloud Phase
-***
+
 | Score | Value |
 |-------|-------|
 |**Hitrate**| 87% |
@@ -37,6 +38,8 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean LCF**| 46% |
 |**Number of observations**| 267 900 |
 
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/cph_validation.png" width="800" alt="SEVIRI_ML: Cloud phase scores against CALIOP on 5x5 degrees grid">
+
 # Cloud Top Pressure
 | Statistic | ALL | LIQ | ICE |
 |-----------|-----|-----|-----|
@@ -47,9 +50,15 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**CALIOP mean [hPa]**| 450.0 |743.9|217.4|
 |**Number of observations**| 267 899|106 258|127 256|
 
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/ctp_validation.png" width="800" alt="SEVIRI_ML: CTP validation statistics against CALIOP on 5x5 degrees grid">
+
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/ctp_type_stats.png" width="800" alt="SEVIRI_ML: CTP validation statistics against CALIOP for each of the available CALIOP cloud types">
+
 # Cloud Top Pressure Uncertainty
- 
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/mpiw_picp_types_plot.png" width="800" alt="SEVIRI_ML: CTP validation statistics against CALIOP for each of the available CALIOP cloud types">
+
 # Cloud Top Temperature
 TBD
+
 # Multilayer Flag (experimental)
 TBD
