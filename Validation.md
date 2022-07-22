@@ -48,4 +48,8 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 |**Number of observations**| 267 899|106 258|127 256|
 
 # Cloud Top Pressure Uncertainty
-     
+ 
+# Cloud Top Temperature
+TBD
+# Multilayer Flag (experimental)
+TBD
