@@ -1,1 +1,0 @@
-### Cloud Mask (CMA)
