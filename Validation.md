@@ -25,15 +25,15 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 ***
 | Score | Value |
 |-------|-------|
-|**Hitrate**| 86 % |
-|**Probability of Detection ice**| 89% |
-|**Probability of Detection liquid**| 82% |
-|**False Alarm Rate ice**| 15%|
-|**False Alarm Rate liquid**| 13%|
-|**Heidke Skill Score**| 0.72|
-|**Hansen-Kuipers Skill Score**|0.71|
-|**CFC Bias**|-2%|
+|**Hitrate**| 87 % |
+|**Probability of Detection ice**| 88% |
+|**Probability of Detection liquid**| 87% |
+|**False Alarm Rate ice**| 11%|
+|**False Alarm Rate liquid**| 15%|
+|**Heidke Skill Score**| 0.74|
+|**Hansen-Kuipers Skill Score**|0.74|
+|**CFC Bias**|-1%|
 | **SEVIRI mean LCF**| 46% |
-|**CALIOP mean LCF**| 44% |
-|**Number of observations**| 261 088 |
+|**CALIOP mean LCF**| 46% |
+|**Number of observations**| 267 900 |
      
