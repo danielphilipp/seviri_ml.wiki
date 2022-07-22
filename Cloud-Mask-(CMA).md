@@ -1,1 +1,0 @@
-This section shows the validation results of the Cloud Mask (CMA) product
