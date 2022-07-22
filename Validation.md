@@ -58,7 +58,8 @@ CALIOP CLAY v4.20 level-2 measurements have been temporally and spatially colloc
 <img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/mpiw_picp_types_plot.png" width="800" alt="SEVIRI_ML: CTP validation statistics against CALIOP for each of the available CALIOP cloud types">
 
 # Cloud Top Temperature
-TBD
+
+<img src="https://github.com/danielphilipp/seviri_ml/blob/main/data/images/ctt_v3_validation_results.png" width="800" alt="SEVIRI_ML: CTT validation statistics against CALIOP on 5x5 degrees grid">
 
 # Multilayer Flag (experimental)
 TBD
